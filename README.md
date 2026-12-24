@@ -14,3 +14,4 @@ Everything I share in my Shorts and Reels: the prompts, links and steps. Comment
 | 006 | [SBI data leak: stay safe from fake SBI calls](006-sbi-data-leak-safety/) | `SAFE` |
 | 007 | [Refund scam: ₹35 curd, ₹98,000 gone. Where real support is](007-refund-scam-official-support/) | `REFUND` |
 | 008 | [Challan.apk: is a hidden app reading your SMS? 2-min checklist](008-apk-sms-stealer-checklist/) | `APK` |
+| 009 | [Meta Muse: setup, 4 tips, 10 ready prompts](009-meta-muse-setup-prompts/) | `LINK` |
