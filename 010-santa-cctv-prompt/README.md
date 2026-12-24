@@ -43,6 +43,6 @@ Jaise Santa ban gaya, waise chor bhi ban sakta hai. Society ya family group mein
 - Photo ke kone mein ✦ Google ka AI nishaan hai, use rehne do.
 - Free Gemini mein photo banane ki limit hai, khatam ho to kuch ghante baad try karo.
 
-Hamne kya test kiya (24 December 2026): upar wali photo isi prompt se bani (Google Flow, Nano Banana 3). Darwaze ki photo bhi AI se bani hai, kisi ka asli ghar nahi.
+Hamne kya test kiya (24 December 2026): upar wali photo isi prompt se bani (Google Flow, Nano Banana 3). Gemini app mein bhi yahi prompt chalaya, 50 second mein aisi hi photo ban gayi. Har baar Santa thoda alag aayega. Darwaze ki photo bhi AI se bani hai, kisi ka asli ghar nahi.
 
 Yeh page Google ka nahi hai, [@codersaurabh](https://www.youtube.com/@codersaurabh) ka hai.
