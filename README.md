@@ -16,3 +16,4 @@ Everything I share in my Shorts and Reels: the prompts, links and steps. Comment
 | 008 | [Challan.apk: is a hidden app reading your SMS? 2-min checklist](008-apk-sms-stealer-checklist/) | `APK` |
 | 009 | [Meta Muse: setup, 4 tips, 10 ready prompts](009-meta-muse-setup-prompts/) | `LINK` |
 | 010 | [Santa caught on CCTV: the full prompt, and how to catch a fake one](010-santa-cctv-prompt/) | `LINK` |
+| 011 | [New Year song in your friend's name with Gemini: the full prompt](011-gemini-new-year-song/) | `LINK` |
